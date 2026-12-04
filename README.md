@@ -1,7 +1,8 @@
-# From Lifestyle and Genomic Signals to Patient Specific Mitigation
+# Which Habit to Change First?
 
-An explainable machine learning pipeline that links a lifestyle dataset of 2,500 teens with genome wide association
-summary statistics for seven mental disorders, and writes one joint mitigation suggestion per synthetic patient.
+A machine learning pipeline that links a lifestyle dataset of 2,500 teens with genome wide association summary
+statistics for seven mental disorders through synthetic patients, ranks the habits of each patient with SHAP values,
+and writes one joint mitigation suggestion per patient.
 This repository holds the notebooks, data, results, pipeline figure and LaTeX source of the paper.
 
 ![Pipeline](figures/pipeline.png)
@@ -88,8 +89,9 @@ Every notebook uses a fixed seed of 42. Notebooks 02 to 06 were run from a fresh
 | Mitigation model: anxiety | 350 patients | 228 | 65.1% |
 
 The mental disorder model separates the studies through study specific columns, not through biology. The high
-accuracy for sleep and screen time comes mostly from predicting tertiary, the most common level; their rare primary
-and secondary levels are mostly missed. For 20 reported test patients, 86 of the 100 mitigation levels are predicted
+accuracy for sleep and screen time comes mostly from predicting tertiary, the most common level; the rare primary
+and secondary levels of sleep, screen time and social media are mostly missed. Because teens are assigned to disorders at random within each risk label, the disorder carries no
+information about the levels beyond the risk label. For 20 reported test patients, 86 of the 100 mitigation levels are predicted
 correctly, and all five are correct for 11 patients. The joint suggestions of 8 of them, one per disorder plus
 both high risk patients, are in `results/mitigation/joint_mitigation_table_K20.csv` (Table IV of the paper).
 

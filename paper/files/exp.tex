@@ -1,0 +1,99 @@
+\section{Results}
+\label{sec:results}
+
+\looseness=-1 The two datasets are first preprocessed, and the models of Steps 2 and 4 are then evaluated to answer two research questions. \textbf{RQ1:} can the mitigation level of each habit be predicted from the patient's disorder, risk label and habit value? \textbf{RQ2:} what joint mitigation suggestions are produced?
+
+\begin{table}[t]
+\centering
+\caption{Accuracy of the Random Forest models.}
+\label{tab:performance}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model & Test set & Correct & Accuracy \\
+\midrule
+Lifestyle model & 2,500 teens & 2,420 & 96.8\% \\
+Mental disorder model & 6,300 variants & 6,300 & 100\% \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Mitigation models (Step 4)}} \\
+Sleep & 350 patients & 310 & 88.6\% \\
+Screen time before sleep & 350 patients & 331 & 94.6\% \\
+Social media & 350 patients & 240 & 68.6\% \\
+Stress & 350 patients & 309 & 88.3\% \\
+Anxiety & 350 patients & 228 & 65.1\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{SHAP values and ranks of patient 1045: a high risk teen paired with a schizophrenia variant (rs28542389).}
+\label{tab:shap}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Feature & Value & SHAP value & Rank \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Lifestyle data}} \\
+Stress & 10 & 0.2747 & 1 \\
+Anxiety & 10 & 0.1935 & 2 \\
+Social media & 7.8 & 0.1102 & 3 \\
+Sleep & 4.2 & 0.0571 & 4 \\
+Screen time before sleep & 2.6 & 0.0102 & 5 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Mental disorder data}} \\
+\texttt{FRQ\_A\_56418} & 0.0128 & 0.1888 & 1 \\
+\texttt{FRQ\_U\_78818} & 0.0141 & 0.1799 & 2 \\
+\texttt{Neff} & 15063.28 & 0.1174 & 3 \\
+\texttt{Neff\_half} & 0 & 0.0803 & 4 \\
+\texttt{HetPVa} & 0.8072 & 0.0674 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\caption{Joint mitigation suggestions of 8 reported patients whose five levels are all predicted correctly: one per disorder and both high risk patients.}
+\label{tab:plans}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}r >{\raggedright\arraybackslash\hyphenpenalty=10000}p{2.3cm} l p{13.2cm}@{}}
+\toprule
+ID & Disorder & Risk & Joint mitigation suggestion \\
+\midrule
+597 & Eating disorders & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.6 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.4 hours to 30 minutes or less; reduce social media from 2.4 hours to under 2 hours a day. \\
+926 & Bipolar disorder & Low & Primary: keep stress at 2 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.7 hours to 30 minutes or less; reduce social media from 2.0 hours to under 2 hours a day. \\
+1003 & Anxiety disorders & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.7 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.7 hours to 30 minutes or less; keep social media at 1.3 hours a day. \\
+1045 & Schizophrenia & High & Primary: lower stress from 10 to 3 or less on a scale of 1 to 10. Secondary: lower anxiety from 10 to 3 or less on a scale of 1 to 10. Tertiary: raise sleep from 4.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 2.6 hours to 30 minutes or less; reduce social media from 7.8 hours to under 2 hours a day. \\
+1396 & Anxiety disorders & High & Primary: lower stress from 10 to 3 or less on a scale of 1 to 10. Secondary: lower anxiety from 10 to 3 or less on a scale of 1 to 10. Tertiary: raise sleep from 4.3 hours to between 8 and 10 hours a night; cut screen time before sleep from 2.9 hours to 30 minutes or less; reduce social media from 7.7 hours to under 2 hours a day. \\
+1406 & ADHD & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.7 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.3 hours to 30 minutes or less; reduce social media from 2.1 hours to under 2 hours a day. \\
+1767 & Major depressive disorder & Low & Primary: keep stress at 2 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 7.6 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.8 hours to 30 minutes or less; reduce social media from 2.0 hours to under 2 hours a day. \\
+2205 & Autism & Medium & Primary: lower stress from 7 to 3 or less on a scale of 1 to 10. Secondary: reduce social media from 4.6 hours to under 2 hours a day. Tertiary: raise sleep from 6.9 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.2 hours to 30 minutes or less; keep anxiety at 3 on a scale of 1 to 10. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Data preprocessing}
+\label{sec:data}
+
+\subsubsection{Lifestyle data}
+\looseness=-1 The lifestyle data is the Teen Mental Health dataset \cite{teen_dataset}. Of its 12 columns, the five habits of Table~\ref{tab:thresholds} are used to compute a risk score for every teen. The scores are then checked by a linear regression, which is trained on 1,250 teens and tested on the other 1,250. It reaches $R^2 = 1$, because the risk score is a fixed sum of the five habits, which a linear model can reproduce exactly. This implies that every risk score was computed correctly, but it does not validate the score against clinical outcomes. Finally, the teens are labelled by \eqref{eq:label}: 891 teens are labelled 0 (low risk), 725 are labelled 1 (medium risk) and 884 are labelled 2 (high risk).
+
+\subsubsection{Mental disorder data}
+\looseness=-1 The seven summary statistics files come from the Psychiatric Genomics Consortium \cite{pgc_download} (Section~\ref{sec:related}). Each of the 12,600 drawn variants is labelled with its disorder: 0 for ADHD, 1 for bipolar disorder, 2 for anxiety disorders, 3 for autism, 4 for schizophrenia, 5 for eating disorders and 6 for MDD. The seven files share nine columns, such as chromosome, position, odds ratio and p value. The other columns are reported by only some studies. Allele frequencies, for example, are named after each study's numbers of cases and controls, such as \texttt{FRQ\_A\_38691} for the 38,691 ADHD cases. When the files are merged, these study specific columns become new features, and a column that a study does not report is filled with 0. The merged data has 30 columns, of which 24 are numeric.
+
+\subsection{Machine learning models}
+\label{sec:setup}
+
+\looseness=-1 All models were implemented in Python with scikit-learn \cite{pedregosa2011} and the SHAP library \cite{lundberg2017}, with a fixed seed of 42. The code, data and results are available at {\def\UrlBreaks{\do\/}\url{https://github.com/anonimoustt/ICMI-2027}}. Each model is measured by its accuracy, the share of test cases that are predicted correctly (Table~\ref{tab:performance}).
+
+\subsubsection{Lifestyle and mental disorder models}
+\looseness=-1 The lifestyle model predicts the correct risk label for 2,420 of the 2,500 teens (96.8\%). A high accuracy is expected, because the label is a function of the five habits, so the model is used mainly to obtain the SHAP ranks. The mental disorder model classifies all 6,300 test variants correctly, but this result should not be read as biological skill, because the study specific columns reveal the source study. Table~\ref{tab:shap} shows the SHAP values and ranks of patient 1045. For the teen, stress and anxiety, both rated 10, push most strongly toward high risk. For the variant, all five highest ranked features are study specific columns. The allele frequencies \texttt{FRQ\_A\_56418} and \texttt{FRQ\_U\_78818} and the effective sample size \texttt{Neff} are reported only by the schizophrenia study. \texttt{Neff\_half} is 0 because this study does not report it, while four other studies do.
+
+\subsubsection{Mitigation models (RQ1)}
+\looseness=-1 The accuracies of the mitigation models must be read together with how the levels are spread. Sleep is tertiary for 657 of the 700 patients, screen time for 685 and social media for 601. The sleep and screen time models therefore reach high accuracy mostly by predicting tertiary, while the rare levels are mostly missed. For sleep, only 1 of the 6 primary and 1 of the 15 secondary test patients are found. For screen time, none of the 7 secondary test patients is found, and for social media, none of the 8 primary ones. Stress, by contrast, is primary for 565 of the 700 patients, and 264 of the 276 primary test patients are found. RQ1 is thus answered only in part: the level is predicted correctly for most patients, but the rare primary and secondary levels of the three daily behaviors are mostly missed.
+
+\subsubsection{Joint mitigation suggestions (RQ2)}
+\looseness=-1 For $K = 20$ test patients drawn at random, 86 of the 100 levels are predicted correctly, and all five levels are correct for 11 patients. Table~\ref{tab:plans} lists 8 of them: the first patient of each disorder and both high risk patients, so that all seven disorders and all three risk labels are covered. They illustrate the form of the suggestions, while the performance is given in Table~\ref{tab:performance}. For the high risk patients 1045 and 1396, stress and anxiety at 10 are primary and secondary, and the three daily behaviors follow as tertiary. For the five low risk patients, stress and anxiety are again primary and secondary, but here they hold the risk low, so an action to keep them is given. Their daily behaviors, such as 6.6 hours of sleep for patient 597, appear only as tertiary. For the medium risk patient 2205, stress at 7 is primary and social media at 4.6 hours is secondary. RQ2 is thus answered as follows: a readable suggestion is produced for each patient, but its order reflects what drives the predicted risk label, not which habit lies furthest from its healthy range.

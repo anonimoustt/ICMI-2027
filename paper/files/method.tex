@@ -6,7 +6,7 @@ The pipeline consists of five steps (Fig.~\ref{fig:pipeline}). Steps 1 and 2 pro
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{files/pipeline.png}
-\caption{The five steps of the pipeline, described in Sections~\ref{sec:step1} to \ref{sec:step5}.}
+\caption{The five steps of the pipeline, described in Section~\ref{sec:method}.}
 \label{fig:pipeline}
 \end{figure*}
 
@@ -14,16 +14,16 @@ The pipeline consists of five steps (Fig.~\ref{fig:pipeline}). Steps 1 and 2 pro
 \label{sec:step1}
 
 \subsubsection{Lifestyle data and risk score}
-The lifestyle data describes 2,500 teens aged 13 to 19 \cite{teen_dataset}, each with a patient ID from 0 to 2499. Five habits are used: hours of sleep, hours of screen time before sleep, hours of daily social media use, and stress and anxiety rated on a scale of 1 to 10. For each habit $f$, a healthy threshold $\tau_f$ is taken at the edge of its low range \cite{paruthi2016,hale2015,riehm2019} (Table~\ref{tab:thresholds}). The deviation of a value $x_f$ from its threshold is
+The lifestyle data describes 2,500 teens aged 13 to 19 \cite{teen_dataset}, each with a patient ID from 0 to 2499. Five habits are used: hours of sleep, hours of screen time before sleep, hours of daily social media use, and stress and anxiety rated on a scale of 1 to 10. Each habit has a low, a moderate and a high range (Table~\ref{tab:thresholds}). The sleep ranges follow adolescent sleep guidance \cite{paruthi2016}, and the screen time and social media ranges are informed by observational studies \cite{hale2015,riehm2019}. The screen time cutoffs and the bins of the two ratings are exploratory, not clinical cutoffs. For each habit $f$, a healthy threshold $\tau_f$ is taken at the edge of its low range. The deviation of a value $x_f$ from its threshold is
 \begin{equation}
 d_f = \begin{cases} \tau_f - x_f & \text{for sleep,} \\ x_f - \tau_f & \text{for the other four habits.} \end{cases}
 \label{eq:deviation}
 \end{equation}
-\looseness=-1 The sign is reversed for sleep, because less sleep is worse. A positive deviation thus always marks a risky value. The risk score is the sum of the deviations, $R = \sum_{f} d_f$. For example, a teen who sleeps 6.5 hours, spends 1.7 hours on screens before bed, uses social media for 3.8 hours and rates stress and anxiety at 6 has deviations of $8-6.5=1.5$ for sleep, $1.7-0.5=1.2$ for screen time, $3.8-2=1.8$ for social media, $6-3=3$ for stress and $6-3=3$ for anxiety, so $R = 10.5$. The scores are then checked by a linear regression that is trained on half of the teens and tested on the other half.
+\looseness=-1 The sign is reversed for sleep, because less sleep is worse. A positive deviation thus marks a risky value, while a value inside the low range gives a deviation of zero or less. The risk score is the sum of the deviations, $R = \sum_{f} d_f$. For example, a teen who sleeps 6.5 hours, spends 1.7 hours on screens before bed, uses social media for 3.8 hours and rates stress and anxiety at 6 has deviations of $8-6.5=1.5$ for sleep, $1.7-0.5=1.2$ for screen time, $3.8-2=1.8$ for social media, $6-3=3$ for stress and $6-3=3$ for anxiety, so $R = 10.5$. The scores are then checked by a linear regression that predicts the score from the five habits. It is trained on half of the teens and tested on the other half.
 
 \begin{table}[t]
 \centering
-\caption{Reference ranges of the five habits and the threshold $\tau_f$ taken from each.}
+\caption{Reference ranges and thresholds $\tau_f$ of the five habits.}
 \label{tab:thresholds}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -32,7 +32,7 @@ d_f = \begin{cases} \tau_f - x_f & \text{for sleep,} \\ x_f - \tau_f & \text{for
 Habit & Low & Moderate & High & $\tau_f$ \\
 \midrule
 Sleep (h/night) & 8 to 10 & 6 to $<$8 & $<$6 & 8 \\
-Screen before sleep & 0 to 30 min & $>$30 to 60 min & $>$60 min & 0.5 h \\
+Screen time before sleep & 0 to 30 min & $>$30 to 60 min & $>$60 min & 0.5 h \\
 Social media (h/day) & $<$2 & 2 to 3 & $>$3 & 2 \\
 Stress (1 to 10) & 1 to 3 & 4 to 6 & 7 to 10 & 3 \\
 Anxiety (1 to 10) & 1 to 3 & 4 to 6 & 7 to 10 & 3 \\
@@ -46,10 +46,10 @@ The labels are set by a fixed rule. With $\mu$ and $\sigma$ the mean and the sam
 y = \begin{cases} 0 \ (\text{low risk}) & R < c_L, \\ 1 \ (\text{medium risk}) & c_L \le R \le c_U, \\ 2 \ (\text{high risk}) & R > c_U. \end{cases}
 \label{eq:label}
 \end{equation}
-The example teen is labelled medium risk.
+The example teen is labelled medium risk. The cuts depend on the data and are not clinical cutoffs.
 
 \subsubsection{Mental disorder data}
-\looseness=-1 Summary statistics of seven disorders are used \cite{pgc_download}: ADHD, bipolar disorder, anxiety disorders, autism, schizophrenia, eating disorders represented by anorexia nervosa, and major depressive disorder. Each row describes a genetic variant, not a person. The column names of the anorexia nervosa file are mapped to the shared names, and its log odds ratio $\beta$ is converted to $\mathrm{OR} = e^{\beta}$. From each file, 1,800 variants are drawn by reservoir sampling with a fixed seed. Their labelling and merging are described in Section~\ref{sec:data}.
+\looseness=-1 Summary statistics of seven disorders are used \cite{pgc_download}: ADHD, bipolar disorder, anxiety disorders, autism, schizophrenia, eating disorders represented by anorexia nervosa, and MDD. Each row describes a genetic variant, not a person. The column names of the anorexia nervosa file are mapped to the shared names, and its log odds ratio $\beta$ is converted to $\mathrm{OR} = e^{\beta}$. From each file, 1,800 variants are drawn by reservoir sampling with a fixed seed.
 
 \subsection{Step 2: ML models and merged files}
 \label{sec:step2}
@@ -58,19 +58,19 @@ The example teen is labelled medium risk.
 \looseness=-1 A Random Forest \cite{breiman2001} of 300 trees predicts the risk label from the five habits. The risk score is not an input, because the label is computed from it. The teens are split into two halves with the same mix of labels, and each half is predicted by a model trained on the other half. Every teen thus receives a probability for each risk label from a model that has not seen it. Each prediction is explained with SHAP values \cite{lundberg2017,lundberg2020}, and the five habits are ranked by their SHAP values: rank 1 is the habit that pushes most strongly toward the predicted label. The probabilities, SHAP values and ranks of all 2,500 teens form the lifestyle merged file.
 
 \subsubsection{Mental disorder model}
-\looseness=-1 A Random Forest of 100 trees predicts the disorder of each variant from its 24 numeric columns. The variants are split into a training half and a test half with the same mix of disorders. The SNP column holds the rs number, an identifier that dbSNP assigns to each unique variation in the order in which records are created \cite{sherry1999}. Like the allele letters and the direction string, it is not an input. For each of the 6,300 test variants, the probability of each disorder and the SHAP values toward the predicted disorder are computed. Unlike the habits, these features are ranked by the absolute size of their SHAP values, largest first. The probabilities and the five highest ranked features, with their SHAP values and ranks, form the mental disorder merged file.
+\looseness=-1 A Random Forest of 100 trees predicts the disorder of each variant from its 24 numeric columns. The variants are split into a training half and a test half with the same mix of disorders. The SNP column, the allele letters and the direction string are not inputs. The SNP column holds the rs number, which dbSNP assigns in the order in which records are created \cite{sherry1999}, so it is an identifier rather than a measurement. For each of the 6,300 test variants, the probability of each disorder and the SHAP values toward the predicted disorder are computed. Unlike the habits, these features are ranked by the absolute size of their SHAP values, largest first. The probabilities and the five highest ranked features, with their SHAP values and ranks, form the mental disorder merged file.
 
 \subsection{Step 3: Synthetic patient data}
 \label{sec:step3}
 
-\looseness=-1 Each teen in the lifestyle data is treated as a patient. Synthetic patient data is generated by giving a patient a randomly chosen genetic variant of one disorder. This pairing carries no biological meaning. Only teens aged 13 to 18 whose label was predicted correctly (2,085) and correctly classified test variants (all 6,300) are used. Teens aged 19 are left out, because sleep guidance for adults differs \cite{paruthi2016}. For each of the seven disorders, 100 patients are drawn at random without repetition, and each is given a different variant of that disorder. The data is balanced across risk labels: of the 100 patients of each disorder, 34, 33 and 33 have risk labels 2, 1 and 0. The 700 patients keep their patient IDs and are split into a training half and a test half with the same mix of disorders and labels. From the test half, $K$ patients are selected for reporting. Finally, one synthetic dataset is built per habit, with the patient ID, variant, disorder, risk label, habit value and habit rank.
+\looseness=-1 Each teen in the lifestyle data is treated as a patient. Synthetic patient data is generated by giving a patient a randomly chosen genetic variant of one disorder. This pairing carries no biological meaning. Only teens aged 13 to 18 whose label was predicted correctly (2,085) and correctly classified test variants (all 6,300) are used. Teens aged 19 are left out, because sleep guidance for adults differs \cite{paruthi2016}. For each of the seven disorders, 100 patients are drawn at random without repetition, and each is given a different variant of that disorder. The data is balanced across risk labels: of the 100 patients of each disorder, 34, 33 and 33 have risk labels 2, 1 and 0. The 700 patients keep their patient IDs and are split into a training half and a test half with the same mix of disorders and labels. From the test half, $K$ patients are drawn at random within each disorder for reporting. Finally, one synthetic dataset is built per habit, with the disorder, risk label, habit value and habit rank of each patient.
 
 \subsection{Step 4: Mitigation levels and models}
 \label{sec:step4}
 
-Each habit of a patient receives a mitigation level from its SHAP rank: primary for rank 1, secondary for rank 2 and tertiary for rank 3 or higher. For each habit, a Random Forest of 300 trees is trained on the training half of its synthetic dataset and applied to the test half. The predicted levels of the test patients are their mitigation suggestions.
+\looseness=-1 Each habit of a patient receives a mitigation level from its SHAP rank: primary for rank 1, secondary for rank 2 and tertiary for rank 3 or higher. The levels give the order in which the habits are addressed. They differ from the levels of prevention, which carry the same names \cite{kisling2023}. For each habit, a Random Forest of 300 trees is trained on the training half of its synthetic dataset and applied to the test half. Its inputs are the disorder, the risk label and the habit value. Balanced class weights are used, so that the rare levels are not ignored. Because the teens are assigned to the disorders at random within each risk label, the disorder carries no information about the levels beyond the risk label. It is kept as an input so that the pipeline can be applied unchanged to real paired data. The predicted levels of the test patients are their mitigation suggestions.
 
 \subsection{Step 5: Joint mitigation suggestion}
 \label{sec:step5}
 
-\looseness=-1 The five mitigation suggestions of a patient are combined into one written mitigation suggestion. The habits are then grouped by predicted level, with primary habits first and tertiary habits last. Within a level, the order sleep, screen time, social media, stress and anxiety is kept. For each habit, one action is written from a fixed template, filled with the patient's value and the threshold of Table~\ref{tab:thresholds}. A value outside the low range gives an action to change it (Table~\ref{tab:plans}). A value inside the low range gives an action to keep it. Because only fixed templates are used, every sentence can be traced to its numbers.
+\looseness=-1 The five mitigation suggestions of a patient are combined into one joint mitigation suggestion. The habits are grouped by predicted level, with primary habits first and tertiary habits last. Within a level, the order sleep, screen time, social media, stress and anxiety is kept. For each habit, one action is written from a fixed template, filled with the patient's value and the low range of Table~\ref{tab:thresholds}. A value outside the low range gives an action to change it (Table~\ref{tab:plans}). A value inside the low range gives an action to keep it. Since fixed templates are used, every sentence can be traced to its numbers.

@@ -7,16 +7,28 @@
 \usepackage{array}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
-\graphicspath{{figures/}}
-\newcommand{\eat}[1]{}
 \begin{document}
+% Applies the IEEE rule for long author lists (first author et al.); defined at the top of references.bib.
 \bstctlcite{IEEEexample:BSTcontrol}
 
-\title{From Lifestyle and Genomic Signals to Patient Specific Mitigation: An Explainable Machine Learning Pipeline for Adolescent Mental Health}
+\title{Which Habit to Change First? A Machine Learning Pipeline Linking Adolescent Lifestyle Data and Genetic Variants Through Synthetic Patients}
 
-\author{\IEEEauthorblockN{}
-\IEEEauthorblockA{\\
-}}
+\author{
+\IEEEauthorblockN{Suhanya Bhattacharyya}
+\IEEEauthorblockA{\textit{Affiliation} \\ % TODO: replace with the affiliation of Suhanya Bhattacharyya
+City, Country \\
+suhanya102011@gmail.com}
+\and
+\IEEEauthorblockN{Khan Mohammad Al Farabi}
+\IEEEauthorblockA{\textit{Florida Institute of Technology} \\
+Melbourne, FL, USA \\
+kfarabi@fit.edu}
+\and
+\IEEEauthorblockN{Patrick Aragon}
+\IEEEauthorblockA{\textit{Florida Institute of Technology} \\
+Melbourne, FL, USA \\
+paragon@fit.edu}
+}
 
 \maketitle
 
@@ -24,7 +36,7 @@
 \input{introduction}
 \input{related_work}
 \input{method}
-\input{experiments}
+\input{exp}
 \input{conclusion}
 
 \bibliographystyle{IEEEtran}
