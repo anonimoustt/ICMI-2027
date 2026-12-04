@@ -1,0 +1,6 @@
+feature,correct,test patients,accuracy,macro F1
+sleep_hours,310,350,0.8857,0.3804
+screen_time_before_sleep,331,350,0.9457,0.486
+daily_social_media_hours,240,350,0.6857,0.3513
+stress_level,309,350,0.8829,0.7149
+anxiety_level,228,350,0.6514,0.6456

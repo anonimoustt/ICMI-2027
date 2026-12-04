@@ -1,0 +1,7 @@
+\begin{abstract}
+Mental health problems often arise during adolescence and are influenced by both daily habits and inherited liability. This paper presents a machine learning pipeline linking lifestyle data from 2,500 teens with genetic variants for seven mental disorders. A risk score is calculated based on deviations of five habits from healthy thresholds and is checked using linear regression. Three risk labels are defined using cutoffs that are computed by leveraging the mean and standard deviation of the risk scores. These labels are predicted from the five habits by a Random Forest with 96.8\% accuracy. For every teen, the probability of each risk label is estimated, and the habits are ranked by their SHAP values. A second Random Forest is trained on half of 12,600 genetic variants. For each of the other 6,300 variants, the probability of each disorder is estimated, and its features are ranked by the size of their SHAP values. The outputs of both models are joined into 700 synthetic patients. For each of the five habits, a model assigns a primary, secondary, or tertiary mitigation level. These mitigation levels across five habits are then combined into mitigation suggestions for a patient. Because the patients are synthetic, the pipeline is presented as a method rather than as clinical evidence.
+\end{abstract}
+
+\begin{IEEEkeywords}
+adolescent mental health, explainable machine learning, SHAP, random forest, GWAS summary statistics, mitigation
+\end{IEEEkeywords}

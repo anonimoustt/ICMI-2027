@@ -1,0 +1,21 @@
+﻿Patient,SNP,Mental Disorder,"Risk Label (0 = low, 1 = medium, 2 = high)",anxiety_level,anxiety_level rank,Mitigation level (rank),Mitigation level (model),Correct
+102,rs2351268,Autism,2,7,2,secondary,tertiary,False
+283,rs148065211,Autism,0,1,2,secondary,secondary,True
+597,rs77028092,Eating Disorders,0,1,2,secondary,secondary,True
+605,rs72713040,Major Depressive Disorder,2,8,2,secondary,primary,False
+926,rs72741376,Bipolar,0,1,2,secondary,secondary,True
+1003,rs2460662,Anxiety,0,1,2,secondary,secondary,True
+1045,rs28542389,Schizophrenia,2,10,2,secondary,secondary,True
+1220,rs9406724,Bipolar,0,1,2,secondary,secondary,True
+1356,rs201668197,Schizophrenia,1,2,5,tertiary,tertiary,True
+1396,rs1989283,Anxiety,2,10,2,secondary,secondary,True
+1404,rs2256677,Anxiety,1,5,2,secondary,primary,False
+1406,rs3784166,ADHD,0,1,2,secondary,secondary,True
+1414,rs7007709,ADHD,2,9,2,secondary,secondary,True
+1767,rs77802893,Major Depressive Disorder,0,1,2,secondary,secondary,True
+1859,rs78672095,ADHD,1,5,2,secondary,primary,False
+1921,rs9597693,Eating Disorders,0,1,2,secondary,secondary,True
+1987,rs141822738,Schizophrenia,0,1,2,secondary,secondary,True
+2205,rs34867553,Autism,1,3,5,tertiary,tertiary,True
+2335,rs4918873,Eating Disorders,2,10,1,primary,secondary,False
+2376,rs6733644,Bipolar,0,1,2,secondary,secondary,True
