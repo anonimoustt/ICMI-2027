@@ -1,0 +1,351 @@
+Patient,SNP,Mental Disorder,"Risk Label (0 = low, 1 = medium, 2 = high)",daily_social_media_hours,daily_social_media_hours rank,Mitigation level (rank),Mitigation level (model),Correct
+15,rs28422142,Schizophrenia,1,3.9,3,tertiary,tertiary,True
+17,rs62236332,Eating Disorders,0,2.2,2,secondary,tertiary,False
+30,rs10866696,Autism,2,6.8,3,tertiary,tertiary,True
+32,rs6702771,Anxiety,0,1.9,3,tertiary,tertiary,True
+36,rs10738765,Anxiety,0,3.9,5,tertiary,tertiary,True
+37,rs2267174,Bipolar,0,1.4,3,tertiary,tertiary,True
+38,rs150228710,Autism,0,1.3,3,tertiary,tertiary,True
+78,rs73242669,Autism,0,2.1,2,secondary,tertiary,False
+83,rs3924593,Eating Disorders,0,2.0,3,tertiary,tertiary,True
+85,rs10432641,Eating Disorders,1,3.5,3,tertiary,secondary,False
+102,rs2351268,Autism,2,6.8,1,primary,tertiary,False
+120,rs141865211,Anxiety,0,3.0,3,tertiary,tertiary,True
+121,rs146632325,Major Depressive Disorder,1,4.3,3,tertiary,secondary,False
+123,rs117466374,Bipolar,1,3.9,2,secondary,tertiary,False
+132,rs7143988,Bipolar,1,4.9,1,primary,tertiary,False
+142,rs10951660,Eating Disorders,1,2.8,4,tertiary,tertiary,True
+151,rs11824830,ADHD,1,5.2,3,tertiary,tertiary,True
+168,rs115552441,ADHD,0,1.3,3,tertiary,tertiary,True
+173,rs7599885,Eating Disorders,1,3.3,3,tertiary,secondary,False
+180,rs17673467,Eating Disorders,1,4.0,3,tertiary,secondary,False
+191,rs79487530,Bipolar,0,1.5,3,tertiary,tertiary,True
+199,rs1606106,Bipolar,1,3.1,4,tertiary,tertiary,True
+206,rs185158849,Schizophrenia,2,7.6,3,tertiary,tertiary,True
+209,rs1657274,Major Depressive Disorder,0,2.9,3,tertiary,tertiary,True
+214,rs10713691,Eating Disorders,0,1.1,3,tertiary,tertiary,True
+217,rs807118,ADHD,1,5.7,3,tertiary,tertiary,True
+225,rs2089131,Major Depressive Disorder,0,1.7,3,tertiary,tertiary,True
+227,rs62050928,Bipolar,2,6.1,3,tertiary,tertiary,True
+230,rs4902064,Eating Disorders,0,1.0,3,tertiary,tertiary,True
+232,rs62462519,Eating Disorders,0,3.5,4,tertiary,tertiary,True
+234,rs9835131,Bipolar,0,1.1,3,tertiary,tertiary,True
+245,rs10518937,Eating Disorders,0,2.7,3,tertiary,tertiary,True
+247,rs6736214,Schizophrenia,0,3.2,3,tertiary,secondary,False
+255,rs77536988,ADHD,2,5.1,5,tertiary,secondary,False
+257,rs11729271,Schizophrenia,1,3.3,4,tertiary,tertiary,True
+265,rs79762953,Schizophrenia,0,1.9,3,tertiary,tertiary,True
+270,rs13188515,Eating Disorders,2,7.1,3,tertiary,tertiary,True
+283,rs148065211,Autism,0,1.8,3,tertiary,primary,False
+297,3:26451164_D_I,Eating Disorders,2,5.8,3,tertiary,tertiary,True
+300,rs144885784,Schizophrenia,1,5.3,4,tertiary,tertiary,True
+301,rs75237956,Bipolar,2,7.3,3,tertiary,tertiary,True
+325,rs145887415,ADHD,0,2.8,3,tertiary,secondary,False
+329,rs4316369,Eating Disorders,1,3.6,3,tertiary,secondary,False
+332,rs36052732,Autism,1,4.5,3,tertiary,secondary,False
+335,rs380420,ADHD,2,8.0,3,tertiary,tertiary,True
+348,rs11926659,Schizophrenia,2,7.6,3,tertiary,tertiary,True
+350,rs79269575,Major Depressive Disorder,2,7.7,3,tertiary,secondary,False
+364,rs58144685,Schizophrenia,1,5.2,3,tertiary,tertiary,True
+366,rs4614696,Bipolar,2,5.0,5,tertiary,tertiary,True
+370,rs12437079,ADHD,0,1.6,3,tertiary,tertiary,True
+372,rs148908143,Schizophrenia,2,7.4,3,tertiary,tertiary,True
+375,rs8002268,Anxiety,1,2.0,5,tertiary,tertiary,True
+383,rs7459029,Eating Disorders,2,6.8,3,tertiary,tertiary,True
+388,rs11883289,Eating Disorders,2,6.5,3,tertiary,tertiary,True
+394,rs72930995,Bipolar,0,2.2,3,tertiary,secondary,False
+405,rs941274,Bipolar,0,1.2,3,tertiary,tertiary,True
+422,rs7793415,Anxiety,2,6.8,2,secondary,tertiary,False
+433,rs28549188,Autism,1,4.8,2,secondary,tertiary,False
+449,rs12586884,Autism,0,2.4,3,tertiary,tertiary,True
+450,rs17138591,ADHD,1,3.7,3,tertiary,secondary,False
+455,rs7803367,Anxiety,1,3.7,4,tertiary,tertiary,True
+456,rs12831733,ADHD,2,6.9,3,tertiary,tertiary,True
+458,chr8_90734873_D,Major Depressive Disorder,1,4.5,2,secondary,secondary,True
+462,rs2921079,Anxiety,1,5.0,3,tertiary,secondary,False
+470,rs8077852,Anxiety,1,4.8,3,tertiary,tertiary,True
+485,rs12547415,Eating Disorders,2,7.6,3,tertiary,tertiary,True
+488,rs115049751,Anxiety,1,4.9,2,secondary,tertiary,False
+490,rs75440391,Autism,0,1.0,3,tertiary,tertiary,True
+493,rs114287350,Major Depressive Disorder,1,3.9,3,tertiary,secondary,False
+495,rs9807360,ADHD,1,3.9,2,secondary,secondary,True
+509,rs140548321,Schizophrenia,2,5.7,3,tertiary,tertiary,True
+527,rs11111477,Major Depressive Disorder,1,3.3,4,tertiary,tertiary,True
+537,rs4954045,Major Depressive Disorder,1,3.9,3,tertiary,secondary,False
+540,rs9542983,Bipolar,1,4.6,2,secondary,secondary,True
+576,rs560454,Schizophrenia,0,1.9,3,tertiary,tertiary,True
+578,rs11907150,Eating Disorders,1,3.9,2,secondary,secondary,True
+587,rs34718862,Major Depressive Disorder,1,5.1,1,primary,tertiary,False
+589,rs11735989,ADHD,0,2.2,3,tertiary,tertiary,True
+591,rs145903909,Autism,0,1.6,3,tertiary,primary,False
+592,rs75712794,Autism,2,5.4,3,tertiary,tertiary,True
+596,rs72893497,ADHD,2,7.3,2,secondary,secondary,True
+597,rs77028092,Eating Disorders,0,2.4,3,tertiary,tertiary,True
+599,rs180735640,Schizophrenia,2,7.0,3,tertiary,tertiary,True
+605,rs72713040,Major Depressive Disorder,2,6.2,3,tertiary,tertiary,True
+608,rs76230964,Bipolar,0,2.3,3,tertiary,secondary,False
+619,rs67573252,Eating Disorders,0,2.2,3,tertiary,tertiary,True
+622,rs79557045,Major Depressive Disorder,0,3.0,3,tertiary,tertiary,True
+625,rs1520211,Schizophrenia,0,1.1,3,tertiary,tertiary,True
+638,rs61991193,Major Depressive Disorder,2,8.0,3,tertiary,secondary,False
+639,rs1437730,Eating Disorders,2,6.0,3,tertiary,tertiary,True
+652,rs78196550,Anxiety,2,6.3,3,tertiary,tertiary,True
+657,rs3999209,Anxiety,2,7.8,3,tertiary,tertiary,True
+658,rs3082890,Schizophrenia,1,5.5,1,primary,tertiary,False
+661,rs139080389,Anxiety,2,6.5,3,tertiary,tertiary,True
+664,rs79418222,Major Depressive Disorder,2,7.8,3,tertiary,secondary,False
+685,rs164372,Eating Disorders,2,6.9,3,tertiary,tertiary,True
+694,rs76477008,Autism,1,3.2,4,tertiary,tertiary,True
+703,rs6947732,Schizophrenia,2,7.6,3,tertiary,tertiary,True
+706,rs28419026,Bipolar,1,4.5,3,tertiary,secondary,False
+710,rs56108414,Anxiety,0,3.2,3,tertiary,tertiary,True
+720,rs141812919,ADHD,0,3.2,3,tertiary,secondary,False
+723,rs140037292,Eating Disorders,2,5.9,3,tertiary,tertiary,True
+733,rs10906331,Schizophrenia,0,3.7,2,secondary,secondary,True
+736,rs9345414,Anxiety,1,4.8,2,secondary,tertiary,False
+739,rs140390777,Schizophrenia,2,4.6,5,tertiary,tertiary,True
+761,rs9704665,Autism,2,7.6,3,tertiary,tertiary,True
+767,rs4539205,Autism,1,4.8,2,secondary,tertiary,False
+773,rs200348651,Schizophrenia,1,4.1,2,secondary,tertiary,False
+787,rs139157093,Eating Disorders,2,6.7,3,tertiary,tertiary,True
+791,rs73810878,ADHD,0,2.8,3,tertiary,secondary,False
+792,rs12465983,Autism,2,6.3,1,primary,tertiary,False
+793,rs144748552,Anxiety,1,4.6,2,secondary,primary,False
+799,rs62500226,Autism,0,3.4,3,tertiary,tertiary,True
+801,rs665024,Autism,0,2.4,3,tertiary,tertiary,True
+802,rs141503604,Major Depressive Disorder,1,3.9,3,tertiary,secondary,False
+818,rs11716398,Eating Disorders,2,5.3,3,tertiary,tertiary,True
+821,rs13186287,Eating Disorders,0,1.2,3,tertiary,tertiary,True
+827,rs1925700,Bipolar,1,3.7,3,tertiary,tertiary,True
+834,rs7171625,Major Depressive Disorder,2,7.1,2,secondary,secondary,True
+835,rs11946227,ADHD,0,1.1,3,tertiary,tertiary,True
+836,rs113762355,Major Depressive Disorder,2,6.4,2,secondary,tertiary,False
+842,rs74754899,Anxiety,0,2.7,3,tertiary,tertiary,True
+849,rs7102076,Bipolar,0,1.0,3,tertiary,tertiary,True
+856,rs4411299,Bipolar,0,3.2,4,tertiary,tertiary,True
+859,rs7859512,Bipolar,0,1.5,3,tertiary,tertiary,True
+860,rs9345948,Schizophrenia,0,2.3,3,tertiary,tertiary,True
+869,rs146628996,Anxiety,0,1.7,3,tertiary,tertiary,True
+890,rs200988248,Autism,2,7.0,3,tertiary,tertiary,True
+894,rs10474113,Eating Disorders,2,7.5,3,tertiary,tertiary,True
+896,rs72638185,Anxiety,2,6.7,3,tertiary,secondary,False
+904,rs34987973,ADHD,0,2.1,3,tertiary,tertiary,True
+920,rs613281,Autism,2,7.7,3,tertiary,tertiary,True
+925,rs113107174,Major Depressive Disorder,2,7.6,3,tertiary,secondary,False
+926,rs72741376,Bipolar,0,2.0,3,tertiary,tertiary,True
+930,rs1980246,Autism,0,3.7,4,tertiary,tertiary,True
+934,rs60789873,ADHD,0,2.3,3,tertiary,tertiary,True
+966,rs62335914,Major Depressive Disorder,2,5.8,3,tertiary,tertiary,True
+967,rs117550515,Major Depressive Disorder,0,1.2,3,tertiary,tertiary,True
+1003,rs2460662,Anxiety,0,1.3,3,tertiary,tertiary,True
+1015,rs194924,ADHD,2,7.4,2,secondary,secondary,True
+1017,rs73578430,Bipolar,1,6.3,4,tertiary,tertiary,True
+1020,rs184021971,Bipolar,1,4.0,3,tertiary,secondary,False
+1022,rs17581709,ADHD,1,3.5,2,secondary,secondary,True
+1031,rs9556400,Schizophrenia,0,3.8,3,tertiary,secondary,False
+1044,rs10935781,ADHD,0,2.5,3,tertiary,tertiary,True
+1045,rs28542389,Schizophrenia,2,7.8,3,tertiary,tertiary,True
+1046,rs78032946,Major Depressive Disorder,2,6.0,3,tertiary,tertiary,True
+1051,rs78756276,Eating Disorders,1,4.7,3,tertiary,secondary,False
+1054,rs4860792,Anxiety,1,4.1,3,tertiary,secondary,False
+1056,rs56747078,Anxiety,0,2.4,2,secondary,tertiary,False
+1066,rs71555309,Bipolar,1,5.2,3,tertiary,tertiary,True
+1069,rs1773319,Schizophrenia,2,7.8,3,tertiary,tertiary,True
+1077,rs4812590,Major Depressive Disorder,2,6.7,3,tertiary,primary,False
+1079,rs74908569,Bipolar,1,3.8,3,tertiary,tertiary,True
+1082,rs1367236,Autism,1,3.4,3,tertiary,tertiary,True
+1087,rs1772645,Major Depressive Disorder,0,2.3,3,tertiary,tertiary,True
+1117,rs12750288,Bipolar,2,6.1,3,tertiary,tertiary,True
+1128,rs74046420,Autism,1,4.6,3,tertiary,secondary,False
+1132,rs57686237,Bipolar,0,1.6,3,tertiary,tertiary,True
+1133,rs7217317,ADHD,1,4.1,3,tertiary,tertiary,True
+1136,rs2237445,ADHD,0,2.9,3,tertiary,secondary,False
+1140,rs10755845,ADHD,2,7.5,3,tertiary,secondary,False
+1147,rs6450182,ADHD,2,7.4,3,tertiary,secondary,False
+1152,rs78729815,ADHD,0,1.6,2,secondary,tertiary,False
+1154,chr1_68827605_D,Major Depressive Disorder,1,4.6,3,tertiary,tertiary,True
+1159,rs10196459,Anxiety,0,1.5,3,tertiary,tertiary,True
+1177,rs4770334,Eating Disorders,1,4.0,3,tertiary,secondary,False
+1182,rs186163532,Schizophrenia,1,3.3,3,tertiary,tertiary,True
+1192,rs280104,Bipolar,2,5.9,3,tertiary,tertiary,True
+1193,rs581009,Anxiety,0,3.0,2,secondary,tertiary,False
+1197,rs115994807,Anxiety,2,6.3,3,tertiary,tertiary,True
+1212,rs9694905,Bipolar,0,1.1,3,tertiary,tertiary,True
+1220,rs9406724,Bipolar,0,1.9,3,tertiary,tertiary,True
+1221,rs73024947,ADHD,1,5.1,3,tertiary,tertiary,True
+1237,rs10533569,Eating Disorders,1,4.3,2,secondary,tertiary,False
+1253,rs117016748,Schizophrenia,1,4.1,1,primary,tertiary,False
+1257,rs4673593,Anxiety,2,4.8,3,tertiary,tertiary,True
+1264,rs6899788,Schizophrenia,2,7.6,3,tertiary,tertiary,True
+1270,rs581165,Autism,1,5.9,5,tertiary,tertiary,True
+1272,rs6573611,ADHD,2,7.5,3,tertiary,secondary,False
+1275,rs17514409,Bipolar,2,6.2,3,tertiary,tertiary,True
+1279,rs329674,Eating Disorders,1,3.1,3,tertiary,secondary,False
+1282,rs653186,Schizophrenia,1,6.0,5,tertiary,tertiary,True
+1287,rs78458830,Schizophrenia,2,7.1,3,tertiary,tertiary,True
+1293,rs404324,Major Depressive Disorder,0,3.8,5,tertiary,tertiary,True
+1304,rs10735464,Anxiety,0,1.4,3,tertiary,tertiary,True
+1327,rs17060240,Eating Disorders,1,4.2,3,tertiary,secondary,False
+1342,rs1013054,Schizophrenia,0,1.4,3,tertiary,tertiary,True
+1344,chr4_11606035_I,Major Depressive Disorder,1,4.6,1,primary,tertiary,False
+1353,rs116854586,Bipolar,1,4.3,3,tertiary,secondary,False
+1356,rs201668197,Schizophrenia,1,3.3,3,tertiary,tertiary,True
+1364,rs9577422,Schizophrenia,1,6.0,5,tertiary,tertiary,True
+1385,rs9553457,Eating Disorders,1,4.3,3,tertiary,tertiary,True
+1387,rs2280715,Autism,2,7.2,3,tertiary,tertiary,True
+1391,rs7801174,Autism,2,7.5,3,tertiary,tertiary,True
+1396,rs1989283,Anxiety,2,7.7,3,tertiary,tertiary,True
+1404,rs2256677,Anxiety,1,5.0,3,tertiary,secondary,False
+1406,rs3784166,ADHD,0,2.1,3,tertiary,tertiary,True
+1414,rs7007709,ADHD,2,7.6,3,tertiary,secondary,False
+1421,rs7957655,Major Depressive Disorder,0,1.6,3,tertiary,tertiary,True
+1432,rs183111339,Major Depressive Disorder,0,4.8,5,tertiary,tertiary,True
+1437,rs6048636,ADHD,2,7.0,2,secondary,tertiary,False
+1438,rs80133418,Schizophrenia,1,4.5,3,tertiary,secondary,False
+1439,rs4272626,Bipolar,1,5.2,3,tertiary,tertiary,True
+1442,rs77329057,Bipolar,2,5.9,2,secondary,tertiary,False
+1455,rs75899213,Major Depressive Disorder,0,5.0,5,tertiary,tertiary,True
+1457,rs456938,Bipolar,2,6.7,3,tertiary,tertiary,True
+1459,rs2092645,Anxiety,0,2.6,3,tertiary,tertiary,True
+1466,rs12263697,Bipolar,2,7.8,3,tertiary,tertiary,True
+1482,rs62494490,Autism,1,2.7,5,tertiary,tertiary,True
+1485,rs13185239,Bipolar,2,7.8,3,tertiary,tertiary,True
+1496,rs201778217m,Schizophrenia,0,3.2,3,tertiary,secondary,False
+1497,rs1415287,Anxiety,1,4.4,2,secondary,secondary,True
+1500,rs142285704,Major Depressive Disorder,1,3.2,3,tertiary,tertiary,True
+1502,rs730760,Autism,0,3.9,5,tertiary,tertiary,True
+1506,rs74877476,Autism,1,2.7,4,tertiary,tertiary,True
+1507,rs78588365,Anxiety,2,5.8,2,secondary,tertiary,False
+1515,rs4433716,Anxiety,0,2.5,3,tertiary,tertiary,True
+1523,rs689103,Major Depressive Disorder,0,1.5,3,tertiary,tertiary,True
+1544,rs7666248,Bipolar,0,4.5,5,tertiary,secondary,False
+1556,rs4510341,Eating Disorders,2,5.9,2,secondary,tertiary,False
+1558,rs61770699,Major Depressive Disorder,1,3.1,3,tertiary,tertiary,True
+1561,rs1038153,Anxiety,1,4.1,3,tertiary,secondary,False
+1566,rs11072103,Major Depressive Disorder,2,5.6,2,secondary,tertiary,False
+1585,rs13129200,Bipolar,1,4.5,3,tertiary,secondary,False
+1594,rs7738672,Autism,2,6.4,3,tertiary,tertiary,True
+1597,rs2167174,Eating Disorders,0,1.8,3,tertiary,tertiary,True
+1608,rs139064121,Anxiety,1,3.0,4,tertiary,tertiary,True
+1620,rs117086439,Schizophrenia,1,5.5,3,tertiary,tertiary,True
+1635,rs113966765,Schizophrenia,0,1.8,3,tertiary,secondary,False
+1641,rs191988399,Autism,0,2.8,3,tertiary,tertiary,True
+1660,rs35417005,Anxiety,0,3.5,4,tertiary,tertiary,True
+1662,rs145586499,ADHD,1,5.9,4,tertiary,tertiary,True
+1668,rs71062788,Eating Disorders,2,5.5,4,tertiary,tertiary,True
+1674,rs13156978,Anxiety,1,4.3,3,tertiary,secondary,False
+1675,rs11664295,ADHD,1,3.5,3,tertiary,secondary,False
+1680,rs72777038,ADHD,0,3.2,3,tertiary,secondary,False
+1684,rs117582403,Bipolar,2,5.2,4,tertiary,tertiary,True
+1694,rs1041181,Autism,2,6.9,3,tertiary,tertiary,True
+1700,rs112200989,Bipolar,2,7.4,3,tertiary,tertiary,True
+1705,rs74286481,Major Depressive Disorder,1,4.1,3,tertiary,secondary,False
+1709,rs2511813,Bipolar,2,6.3,3,tertiary,tertiary,True
+1718,rs6916491,Eating Disorders,0,1.3,3,tertiary,tertiary,True
+1723,rs10757270,Autism,2,5.2,4,tertiary,tertiary,True
+1729,rs75514465,ADHD,1,6.2,2,secondary,tertiary,False
+1738,rs75254046,Schizophrenia,2,5.4,4,tertiary,tertiary,True
+1747,rs9315053,Major Depressive Disorder,0,1.4,3,tertiary,tertiary,True
+1760,rs11652884,Eating Disorders,1,4.5,3,tertiary,tertiary,True
+1761,rs112475270,Schizophrenia,2,7.4,3,tertiary,tertiary,True
+1767,rs77802893,Major Depressive Disorder,0,2.0,3,tertiary,tertiary,True
+1785,rs575546,ADHD,2,7.3,3,tertiary,secondary,False
+1786,rs13115045,Autism,0,1.7,3,tertiary,primary,False
+1790,rs77091964,Bipolar,2,7.8,3,tertiary,tertiary,True
+1808,rs241663,Anxiety,2,7.5,3,tertiary,secondary,False
+1813,rs12568677,Major Depressive Disorder,1,5.7,3,tertiary,tertiary,True
+1816,rs9889271,Schizophrenia,0,2.9,3,tertiary,secondary,False
+1843,rs11964425,ADHD,2,7.1,3,tertiary,tertiary,True
+1850,rs73158265,Anxiety,2,6.0,3,tertiary,tertiary,True
+1851,rs4495952,Autism,0,2.8,3,tertiary,tertiary,True
+1854,rs35363097,ADHD,1,3.6,3,tertiary,secondary,False
+1859,rs78672095,ADHD,1,5.6,3,tertiary,tertiary,True
+1872,rs2405378,Major Depressive Disorder,2,7.4,3,tertiary,tertiary,True
+1873,rs241212,Autism,2,4.5,5,tertiary,tertiary,True
+1877,rs338049,ADHD,2,7.8,3,tertiary,tertiary,True
+1893,rs58485233,ADHD,0,1.5,3,tertiary,tertiary,True
+1894,rs13218100,Schizophrenia,0,1.4,3,tertiary,tertiary,True
+1902,rs2817934,Eating Disorders,2,6.1,3,tertiary,tertiary,True
+1907,rs6667713,ADHD,1,3.5,3,tertiary,secondary,False
+1908,rs1431215,Anxiety,1,4.7,3,tertiary,primary,False
+1910,rs2767314,Major Depressive Disorder,1,4.3,1,primary,secondary,False
+1921,rs9597693,Eating Disorders,0,1.7,3,tertiary,tertiary,True
+1922,rs667610,Autism,0,1.1,3,tertiary,tertiary,True
+1932,rs137874689,ADHD,2,7.0,3,tertiary,tertiary,True
+1948,rs2900067,Schizophrenia,0,5.1,5,tertiary,tertiary,True
+1952,rs12544430,Anxiety,2,6.8,3,tertiary,tertiary,True
+1962,rs73097755,Schizophrenia,2,8.0,2,secondary,tertiary,False
+1964,rs62291194,Eating Disorders,1,4.4,3,tertiary,tertiary,True
+1967,rs187855898,Autism,2,6.6,3,tertiary,primary,False
+1968,rs7445022,Major Depressive Disorder,1,4.2,3,tertiary,secondary,False
+1971,rs79481196,Anxiety,1,4.4,3,tertiary,secondary,False
+1974,rs6871868,Bipolar,1,2.7,5,tertiary,tertiary,True
+1986,rs12546257,Major Depressive Disorder,2,6.4,2,secondary,tertiary,False
+1987,rs141822738,Schizophrenia,0,2.5,3,tertiary,secondary,False
+1988,rs9355527,Eating Disorders,0,2.2,3,tertiary,tertiary,True
+1990,rs1414260,ADHD,2,7.5,3,tertiary,secondary,False
+2000,rs2487249,ADHD,2,7.8,3,tertiary,tertiary,True
+2013,rs2749786,Bipolar,1,3.7,3,tertiary,tertiary,True
+2015,rs7727290,Anxiety,2,5.8,3,tertiary,tertiary,True
+2040,rs59397125,Bipolar,2,7.6,3,tertiary,tertiary,True
+2041,rs114328943,Bipolar,1,3.8,3,tertiary,tertiary,True
+2064,rs78730696,ADHD,0,1.1,3,tertiary,tertiary,True
+2066,rs78718907,Anxiety,2,7.5,3,tertiary,secondary,False
+2067,rs4237784,Eating Disorders,1,5.7,4,tertiary,secondary,False
+2070,rs879390,ADHD,1,4.8,2,secondary,secondary,True
+2073,rs1701947,Autism,0,1.5,3,tertiary,tertiary,True
+2079,rs118067960,Schizophrenia,1,5.5,3,tertiary,tertiary,True
+2081,rs113645435,ADHD,2,7.1,3,tertiary,tertiary,True
+2093,rs34996358,Autism,1,4.2,3,tertiary,secondary,False
+2094,rs61926872,Major Depressive Disorder,2,6.3,3,tertiary,tertiary,True
+2105,rs4528979,Bipolar,2,7.1,3,tertiary,tertiary,True
+2111,rs924025,Autism,2,6.5,3,tertiary,tertiary,True
+2116,rs113159078,Major Depressive Disorder,2,7.1,3,tertiary,secondary,False
+2134,rs7638881,ADHD,1,4.5,2,secondary,secondary,True
+2138,rs139209076,Autism,2,6.8,3,tertiary,tertiary,True
+2146,rs79546027,Major Depressive Disorder,0,3.3,3,tertiary,tertiary,True
+2156,rs185551682,Eating Disorders,2,4.8,4,tertiary,tertiary,True
+2159,rs2426620,Schizophrenia,0,4.1,5,tertiary,tertiary,True
+2168,rs2527095,Autism,0,1.1,3,tertiary,tertiary,True
+2188,rs10789209,Bipolar,2,7.6,3,tertiary,tertiary,True
+2189,rs79661891,Major Depressive Disorder,2,7.8,2,secondary,secondary,True
+2192,rs7910674,Autism,1,4.8,2,secondary,tertiary,False
+2195,rs10268249,Anxiety,2,5.6,3,tertiary,tertiary,True
+2205,rs34867553,Autism,1,4.6,2,secondary,secondary,True
+2207,rs1571735,Autism,0,2.1,3,tertiary,tertiary,True
+2213,rs6473821,Eating Disorders,0,1.1,3,tertiary,tertiary,True
+2234,rs142160737,Eating Disorders,0,1.2,3,tertiary,tertiary,True
+2236,rs11035660,ADHD,1,6.1,3,tertiary,tertiary,True
+2254,rs4806218,Autism,1,4.7,3,tertiary,secondary,False
+2259,rs12690815,Major Depressive Disorder,1,5.2,3,tertiary,tertiary,True
+2268,rs28361973,Major Depressive Disorder,0,2.0,3,tertiary,tertiary,True
+2275,rs7986452,Schizophrenia,0,2.7,3,tertiary,secondary,False
+2287,rs17370091,Schizophrenia,1,3.8,3,tertiary,secondary,False
+2300,rs77052492,Anxiety,2,6.0,3,tertiary,tertiary,True
+2302,rs2427731,Bipolar,1,3.6,3,tertiary,tertiary,True
+2309,rs12640498,Bipolar,0,5.0,5,tertiary,tertiary,True
+2335,rs4918873,Eating Disorders,2,5.3,3,tertiary,tertiary,True
+2336,rs7300895,Anxiety,1,5.6,3,tertiary,secondary,False
+2338,rs2008410,Major Depressive Disorder,0,2.5,3,tertiary,tertiary,True
+2356,rs33931313,Eating Disorders,0,3.6,3,tertiary,tertiary,True
+2358,rs701625,Anxiety,0,2.4,3,tertiary,tertiary,True
+2369,rs62524835,Anxiety,0,2.0,3,tertiary,tertiary,True
+2370,rs115826670,Major Depressive Disorder,0,3.7,3,tertiary,tertiary,True
+2376,rs6733644,Bipolar,0,1.6,3,tertiary,tertiary,True
+2377,rs11149714,Schizophrenia,1,6.1,4,tertiary,tertiary,True
+2381,rs146648314,Autism,1,4.4,2,secondary,secondary,True
+2397,rs1109689,Autism,1,5.5,3,tertiary,secondary,False
+2398,rs10782642,Bipolar,0,1.2,3,tertiary,tertiary,True
+2401,rs112757114,Autism,1,4.8,2,secondary,tertiary,False
+2407,rs200183171,Schizophrenia,1,4.3,2,secondary,secondary,True
+2413,rs115965727,ADHD,1,2.7,4,tertiary,tertiary,True
+2415,rs10495260,Major Depressive Disorder,0,2.2,3,tertiary,tertiary,True
+2421,rs2309521,Eating Disorders,2,5.6,2,secondary,tertiary,False
+2432,rs2298566,Eating Disorders,1,5.0,4,tertiary,secondary,False
+2437,rs7097300,Major Depressive Disorder,2,7.6,3,tertiary,secondary,False
+2438,rs12775540,Schizophrenia,2,5.7,3,tertiary,tertiary,True
+2449,rs2109273,Anxiety,2,5.6,3,tertiary,tertiary,True
+2451,rs151107929,Schizophrenia,2,7.5,3,tertiary,tertiary,True
+2463,rs12127178,Anxiety,1,4.2,3,tertiary,secondary,False
+2464,rs143160896,Autism,2,5.4,4,tertiary,tertiary,True
+2497,rs2430193,Schizophrenia,2,6.3,3,tertiary,tertiary,True

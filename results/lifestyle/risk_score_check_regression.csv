@@ -1,0 +1,5 @@
+Model,Data,R2,RMSE
+Linear regression,"Training (1,250 teens)",1.0,6.675365156174755e-15
+Linear regression,"Test (1,250 teens)",1.0,6.7252219978828185e-15
+Random Forest regressor,"Training (1,250 teens)",0.9994426942735388,0.20697086536783832
+Random Forest regressor,"Test (1,250 teens)",0.9961452363388894,0.5412392962657309

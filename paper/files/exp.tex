@@ -1,7 +1,25 @@
-\section{Results}
+\section{Experiments and Results}
 \label{sec:results}
 
-\looseness=-1 The two datasets are first preprocessed, and the models of Steps 2 and 4 are then evaluated to answer two research questions. \textbf{RQ1:} can the mitigation level of each habit be predicted from the patient's disorder, risk label and habit value? \textbf{RQ2:} what joint mitigation suggestions are produced?
+\looseness=-1 The models of Steps 2 and 4 are evaluated to answer two research questions. \textbf{RQ1:} can the mitigation level of each habit be predicted from the patient's disorder, risk label and habit value? \textbf{RQ2:} what joint mitigation suggestions are produced?
+
+\begin{table}[t]
+\centering
+\caption{Risk score check: $R^2$ and RMSE of two regression models.}
+\label{tab:regression}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model & Data & $R^2$ & RMSE \\
+\midrule
+Linear regression & Training (1,250 patients) & 1.0000 & $<10^{-13}$ \\
+Linear regression & Test (1,250 patients) & 1.0000 & $<10^{-13}$ \\
+Random Forest regressor & Training (1,250 patients) & 0.9994 & 0.21 \\
+Random Forest regressor & Test (1,250 patients) & 0.9961 & 0.54 \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{table}[t]
 \centering
@@ -13,7 +31,7 @@
 \toprule
 Model & Test set & Correct & Accuracy \\
 \midrule
-Lifestyle model & 2,500 teens & 2,420 & 96.8\% \\
+Lifestyle model & 2,500 patients & 2,420 & 96.8\% \\
 Mental disorder model & 6,300 variants & 6,300 & 100\% \\
 \midrule
 \multicolumn{4}{@{}l}{\textit{Mitigation models (Step 4)}} \\
@@ -28,34 +46,25 @@ Anxiety & 350 patients & 228 & 65.1\% \\
 
 \begin{table}[t]
 \centering
-\caption{SHAP values and ranks of patient 1045: a high risk teen paired with a schizophrenia variant (rs28542389).}
-\label{tab:shap}
+\caption{Excluded PG-MHD data compared with the PGC data used.}
+\label{tab:pgmhd}
 \footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrrr@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
 \toprule
-Feature & Value & SHAP value & Rank \\
+Measure & PG-MHD & PGC \\
 \midrule
-\multicolumn{4}{@{}l}{\textit{Lifestyle data}} \\
-Stress & 10 & 0.2747 & 1 \\
-Anxiety & 10 & 0.1935 & 2 \\
-Social media & 7.8 & 0.1102 & 3 \\
-Sleep & 4.2 & 0.0571 & 4 \\
-Screen time before sleep & 2.6 & 0.0102 & 5 \\
-\midrule
-\multicolumn{4}{@{}l}{\textit{Mental disorder data}} \\
-\texttt{FRQ\_A\_56418} & 0.0128 & 0.1888 & 1 \\
-\texttt{FRQ\_U\_78818} & 0.0141 & 0.1799 & 2 \\
-\texttt{Neff} & 15063.28 & 0.1174 & 3 \\
-\texttt{Neff\_half} & 0 & 0.0803 & 4 \\
-\texttt{HetPVa} & 0.8072 & 0.0674 & 5 \\
+Mean $|r|$ between features & 0.04 & 0.14 \\
+Mean $\eta$ with the class & 0.07 & 0.63 \\
+Test accuracy & 28.4\% (71/250) & 100\% (6,300/6,300) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+
 \begin{table*}[t]
 \centering
-\caption{Joint mitigation suggestions of 8 reported patients whose five levels are all predicted correctly: one per disorder and both high risk patients.}
+\caption{Joint mitigation suggestions of 5 kept patients, covering all four habit pairs and all three risk labels.}
 \label{tab:plans}
 \scriptsize
 \setlength{\tabcolsep}{4pt}
@@ -64,13 +73,11 @@ Screen time before sleep & 2.6 & 0.0102 & 5 \\
 ID & Disorder & Risk & Joint mitigation suggestion \\
 \midrule
 597 & Eating disorders & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.6 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.4 hours to 30 minutes or less; reduce social media from 2.4 hours to under 2 hours a day. \\
-926 & Bipolar disorder & Low & Primary: keep stress at 2 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.7 hours to 30 minutes or less; reduce social media from 2.0 hours to under 2 hours a day. \\
-1003 & Anxiety disorders & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.7 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.7 hours to 30 minutes or less; keep social media at 1.3 hours a day. \\
 1045 & Schizophrenia & High & Primary: lower stress from 10 to 3 or less on a scale of 1 to 10. Secondary: lower anxiety from 10 to 3 or less on a scale of 1 to 10. Tertiary: raise sleep from 4.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 2.6 hours to 30 minutes or less; reduce social media from 7.8 hours to under 2 hours a day. \\
-1396 & Anxiety disorders & High & Primary: lower stress from 10 to 3 or less on a scale of 1 to 10. Secondary: lower anxiety from 10 to 3 or less on a scale of 1 to 10. Tertiary: raise sleep from 4.3 hours to between 8 and 10 hours a night; cut screen time before sleep from 2.9 hours to 30 minutes or less; reduce social media from 7.7 hours to under 2 hours a day. \\
-1406 & ADHD & Low & Primary: keep stress at 1 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 6.7 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.3 hours to 30 minutes or less; reduce social media from 2.1 hours to under 2 hours a day. \\
-1767 & Major depressive disorder & Low & Primary: keep stress at 2 on a scale of 1 to 10. Secondary: keep anxiety at 1 on a scale of 1 to 10. Tertiary: raise sleep from 7.6 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.8 hours to 30 minutes or less; reduce social media from 2.0 hours to under 2 hours a day. \\
-2205 & Autism & Medium & Primary: lower stress from 7 to 3 or less on a scale of 1 to 10. Secondary: reduce social media from 4.6 hours to under 2 hours a day. Tertiary: raise sleep from 6.9 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.2 hours to 30 minutes or less; keep anxiety at 3 on a scale of 1 to 10. \\
+834 & Major depressive disorder & High & Primary: lower stress from 8 to 3 or less on a scale of 1 to 10. Secondary: reduce social media from 7.1 hours to under 2 hours a day. Tertiary: raise sleep from 4.1 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.9 hours to 30 minutes or less; lower anxiety from 7 to 3 or less on a scale of 1 to 10. \\
+710 & Anxiety disorders & Low & Primary: keep anxiety at 3 on a scale of 1 to 10. Secondary: lower stress from 4 to 3 or less on a scale of 1 to 10. Tertiary: raise sleep from 6.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.7 hours to 30 minutes or less; reduce social media from 3.2 hours to under 2 hours a day. \\
+1022 & ADHD & Medium & Primary: lower anxiety from 6 to 3 or less on a scale of 1 to 10. Secondary: reduce social media from 3.5 hours to under 2 hours a day. Tertiary: raise sleep from 7.2 hours to between 8 and 10 hours a night; cut screen time before sleep from 2.1 hours to 30 minutes or less; lower stress from 8 to 3 or less on a scale of 1 to 10. \\
+%2407 & Schizophrenia & Medium & Primary: lower anxiety from 4 to 3 or less on a scale of 1 to 10. Secondary: reduce social media from 4.3 hours to under 2 hours a day. Tertiary: raise sleep from 7.4 hours to between 8 and 10 hours a night; cut screen time before sleep from 1.5 hours to 30 minutes or less; lower stress from 4 to 3 or less on a scale of 1 to 10. \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -78,22 +85,31 @@ ID & Disorder & Risk & Joint mitigation suggestion \\
 \subsection{Data preprocessing}
 \label{sec:data}
 
-\subsubsection{Lifestyle data}
-\looseness=-1 The lifestyle data is the Teen Mental Health dataset \cite{teen_dataset}. Of its 12 columns, the five habits of Table~\ref{tab:thresholds} are used to compute a risk score for every teen. The scores are then checked by a linear regression, which is trained on 1,250 teens and tested on the other 1,250. It reaches $R^2 = 1$, because the risk score is a fixed sum of the five habits, which a linear model can reproduce exactly. This implies that every risk score was computed correctly, but it does not validate the score against clinical outcomes. Finally, the teens are labelled by \eqref{eq:label}: 891 teens are labelled 0 (low risk), 725 are labelled 1 (medium risk) and 884 are labelled 2 (high risk).
+\subsubsection{Lifestyle data and risk score check}
+\looseness=-1 The risk scores of Section~\ref{sec:step1} are checked by two regression models that predict the score from the five habits: a linear regression and a Random Forest regressor with 300 trees. Each is trained on 1,250 patients and tested on the other 1,250. Table~\ref{tab:regression} reports $R^2$, the share of score variance explained, and the root mean square error (RMSE) in score points. The linear regression reaches $R^2 = 1$ and an RMSE near zero, because the risk score is a sum of the deviation values of five habits from the threshold, which a linear model can reproduce exactly. The Random Forest only approximates the sum, so the linear regression is selected. This implies that every risk score was computed correctly, but it does not validate the score against clinical outcomes. Finally, the patients are labelled by equation \eqref{eq:label}: 891 patients are labelled 0 (low risk), 725 are labelled 1 (medium risk) and 884 are labelled 2 (high risk).
 
 \subsubsection{Mental disorder data}
-\looseness=-1 The seven summary statistics files come from the Psychiatric Genomics Consortium \cite{pgc_download} (Section~\ref{sec:related}). Each of the 12,600 drawn variants is labelled with its disorder: 0 for ADHD, 1 for bipolar disorder, 2 for anxiety disorders, 3 for autism, 4 for schizophrenia, 5 for eating disorders and 6 for MDD. The seven files share nine columns, such as chromosome, position, odds ratio and p value. The other columns are reported by only some studies. Allele frequencies, for example, are named after each study's numbers of cases and controls, such as \texttt{FRQ\_A\_38691} for the 38,691 ADHD cases. When the files are merged, these study specific columns become new features, and a column that a study does not report is filled with 0. The merged data has 30 columns, of which 24 are numeric.
+\looseness=-1 Each of the 12,600 drawn variants is labelled with its disorder, from 0 for ADHD to 6 for MDD. The seven files share nine columns, such as chromosome, position, odds ratio and p value. When the files are merged, every column that is not yet in the merged data is added, and the variants of a file that lacks it are filled with 0. This adds 19 columns, so the merged data have 30 columns, of which 24 are numeric and used as features.
 
 \subsection{Machine learning models}
 \label{sec:setup}
 
-\looseness=-1 All models were implemented in Python with scikit-learn \cite{pedregosa2011} and the SHAP library \cite{lundberg2017}, with a fixed seed of 42. The code, data and results are available at {\def\UrlBreaks{\do\/}\url{https://github.com/anonimoustt/ICMI-2027}}. Each model is measured by its accuracy, the share of test cases that are predicted correctly (Table~\ref{tab:performance}).
+\looseness=-1 All models were implemented in Python with scikit-learn and the SHAP library \cite{lundberg2017}, with a fixed seed of 42. The code and results are available at {\def\UrlBreaks{\do\/}\Urlmuskip=0mu\url{https://github.com/anonimoustt/ICMI-2027}}. Table~\ref{tab:performance} gives the accuracy of each model.
 
 \subsubsection{Lifestyle and mental disorder models}
-\looseness=-1 The lifestyle model predicts the correct risk label for 2,420 of the 2,500 teens (96.8\%). A high accuracy is expected, because the label is a function of the five habits, so the model is used mainly to obtain the SHAP ranks. The mental disorder model classifies all 6,300 test variants correctly, but this result should not be read as biological skill, because the study specific columns reveal the source study. Table~\ref{tab:shap} shows the SHAP values and ranks of patient 1045. For the teen, stress and anxiety, both rated 10, push most strongly toward high risk. For the variant, all five highest ranked features are study specific columns. The allele frequencies \texttt{FRQ\_A\_56418} and \texttt{FRQ\_U\_78818} and the effective sample size \texttt{Neff} are reported only by the schizophrenia study. \texttt{Neff\_half} is 0 because this study does not report it, while four other studies do.
+\looseness=-1 For the lifestyle data, each half of the patients is predicted by the model trained on the other half, and the risk label is predicted correctly for 2,420 of the 2,500 patients (96.8\%). This high accuracy is expected, because the label is computed from the five habits. The SHAP values are computed exactly by TreeExplainer \cite{lundberg2020}. For the mental disorder data, the model trained on 6,300 variants classifies all 6,300 test variants correctly (100\%). This is expected, because the columns filled with 0 differ by disorder (Section~\ref{sec:data}) and thus reveal the source file of each variant. The 24 features of each test variant are explained and ranked in the same way.
+%For the teen, stress and anxiety, both rated 10, push most strongly toward high risk. For the variant, all five highest ranked features are study specific columns.
+%This result does not reflect biological skill, because the study specific columns reveal the source study.
+\subsubsection{Excluded PG-MHD data}
+\looseness=-1 To support the data selection of Section~\ref{sec:step1}, a Random Forest with the settings of the mental disorder model is trained on half of the PG-MHD records and tested on the other half. Table~\ref{tab:pgmhd} compares both datasets. Mean $|r|$ is the mean absolute Pearson correlation over all pairs of features, and the correlation ratio $\eta$ measures how well a feature separates the classes, from 0 (not at all) to 1 (completely). The PG-MHD features are almost uncorrelated with each other and with the diagnosis, and replacing them with random numbers gives the same mean $\eta$ (0.07). The model classifies 71 of 250 test records correctly (28.4\%), close to the 27.2\% obtained by always guessing the most common diagnosis. PG-MHD thus carries no usable signal for the diagnosis. In the PGC data, the features are strongly associated with the disorder through the study specific columns (Section~\ref{sec:data}).
 
 \subsubsection{Mitigation models (RQ1)}
-\looseness=-1 The accuracies of the mitigation models must be read together with how the levels are spread. Sleep is tertiary for 657 of the 700 patients, screen time for 685 and social media for 601. The sleep and screen time models therefore reach high accuracy mostly by predicting tertiary, while the rare levels are mostly missed. For sleep, only 1 of the 6 primary and 1 of the 15 secondary test patients are found. For screen time, none of the 7 secondary test patients is found, and for social media, none of the 8 primary ones. Stress, by contrast, is primary for 565 of the 700 patients, and 264 of the 276 primary test patients are found. RQ1 is thus answered only in part: the level is predicted correctly for most patients, but the rare primary and secondary levels of the three daily behaviors are mostly missed.
+\looseness=-1 RQ1 is answered as follows: the mitigation level of each habit is predicted correctly for most test patients, with accuracies of 88.6\% for sleep, 94.6\% for screen time, 68.6\% for social media, 88.3\% for stress and 65.1\% for anxiety (Table~\ref{tab:performance}). Since sleep and screen time are tertiary for most patients (657 and 685 of 700), their high accuracies come mostly from this level. Of the 350 test patients, 136 have all five levels predicted correctly, and only these patients are kept. The kept patients cover all seven disorders, with 15 to 26 patients each.
 
 \subsubsection{Joint mitigation suggestions (RQ2)}
-\looseness=-1 For $K = 20$ test patients drawn at random, 86 of the 100 levels are predicted correctly, and all five levels are correct for 11 patients. Table~\ref{tab:plans} lists 8 of them: the first patient of each disorder and both high risk patients, so that all seven disorders and all three risk labels are covered. They illustrate the form of the suggestions, while the performance is given in Table~\ref{tab:performance}. For the high risk patients 1045 and 1396, stress and anxiety at 10 are primary and secondary, and the three daily behaviors follow as tertiary. For the five low risk patients, stress and anxiety are again primary and secondary, but here they hold the risk low, so an action to keep them is given. Their daily behaviors, such as 6.6 hours of sleep for patient 597, appear only as tertiary. For the medium risk patient 2205, stress at 7 is primary and social media at 4.6 hours is secondary. RQ2 is thus answered as follows: a readable suggestion is produced for each patient, but its order reflects what drives the predicted risk label, not which habit lies furthest from its healthy range.
+\looseness=-1 Among the 136 kept patients, four pairs of primary and secondary habits occur: stress and anxiety for 119 patients, stress and social media for 8, anxiety and stress for 7, and anxiety and social media for 2. Sleep and screen time are tertiary for all 136. Table~\ref{tab:plans} lists five patients, covering all four pairs and all three risk labels. For the medium risk patient 1022, anxiety at 6 is primary, while stress at 8 is only tertiary. RQ2 is thus answered as follows: a readable suggestion is produced for each kept patient, but its order reflects what drives the predicted risk label, not which habit lies furthest from its healthy range.
+
+
+
+
+

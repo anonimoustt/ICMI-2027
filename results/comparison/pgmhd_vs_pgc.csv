@@ -1,0 +1,10 @@
+,PG-MHD,PGC
+Records,500,12600
+Features,83,24
+Classes,4,7
+Mean |r| between features,0.04,0.14
+Mean eta with the class,0.07,0.63
+Share of the most common class (%),27.2,14.3
+Test accuracy (%),28.4,100.0
+Correct / test records,71/250,6300/6300
+Five fold CV accuracy (%),28.8,100.0
